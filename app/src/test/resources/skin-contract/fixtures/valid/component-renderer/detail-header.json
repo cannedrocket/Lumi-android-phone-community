@@ -1,0 +1,40 @@
+{
+  "id": "detailHeaderRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "detailHeader",
+    "id": "movieDetailHeader",
+    "variant": "backdropHeader",
+    "props": {
+      "showLogo": true,
+      "showPoster": true,
+      "gradient": "leftAndBottom"
+    }
+  },
+  "data": {
+    "title": "Blade Runner 2049",
+    "subtitle": "2017 · 164 min",
+    "description": "A young blade runner uncovers a secret that could reshape society.",
+    "backdropImage": {
+      "url": "/fixtures/backdrops/blade-runner-2049.jpg",
+      "kind": "backdrop",
+      "alt": "Blade Runner 2049 backdrop"
+    }
+  },
+  "snapshot": {
+    "type": "detailHeader",
+    "variant": "backdropHeader",
+    "role": "detailHeader",
+    "itemCount": 1,
+    "primaryText": "Blade Runner 2049",
+    "fallbackUsed": false,
+    "supportsFocus": false
+  }
+}

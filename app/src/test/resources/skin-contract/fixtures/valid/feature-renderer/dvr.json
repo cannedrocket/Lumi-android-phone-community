@@ -1,0 +1,483 @@
+{
+  "id": "dvrFeatureShell",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "surface": {
+    "surface": "dvr",
+    "kind": "feature",
+    "feature": "dvr",
+    "enabledForClient": true,
+    "layout": {
+      "web": "masterDetail",
+      "macos": "masterDetail",
+      "appleTv": "tabbedRows",
+      "androidTv": "tabbedRows",
+      "ipad": "masterDetail",
+      "androidTablet": "masterDetail"
+    },
+    "requiredCapabilities": [
+      "feature.dvr.masterDetail.v1",
+      "feature.dvr.tabbedRows.v1"
+    ],
+    "regions": {
+      "tabs": {
+        "widget": "DvrTabSelector",
+        "variant": "segmented",
+        "items": [
+          "recordings",
+          "schedule",
+          "rules"
+        ]
+      },
+      "recordings": {
+        "widget": "DvrRecordingList",
+        "variant": "posterRows"
+      },
+      "schedule": {
+        "widget": "DvrScheduleTimeline",
+        "variant": "channelTimeline",
+        "props": {
+          "hourWindow": 6,
+          "showChannelLogos": true,
+          "compactRows": false
+        }
+      },
+      "rules": {
+        "widget": "DvrRuleList",
+        "variant": "compactRows"
+      },
+      "detail": {
+        "widget": "DvrDetailPane",
+        "variant": "sidePanel"
+      }
+    }
+  },
+  "snapshots": {
+    "web": {
+      "surface": "dvr",
+      "feature": "dvr",
+      "layout": "masterDetail",
+      "enabledForClient": true,
+      "controller": "DvrFeatureController",
+      "focusPolicy": "platform",
+      "regionCount": 5,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 5,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 2,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "tabs",
+          "widget": "DvrTabSelector",
+          "variant": "segmented",
+          "role": "tabs",
+          "itemCount": 3,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "recordings",
+          "widget": "DvrRecordingList",
+          "variant": "posterRows",
+          "role": "recordings",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "schedule",
+          "widget": "DvrScheduleTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "rules",
+          "widget": "DvrRuleList",
+          "variant": "compactRows",
+          "role": "rules",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "detail",
+          "widget": "DvrDetailPane",
+          "variant": "sidePanel",
+          "role": "detail",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "macos": {
+      "surface": "dvr",
+      "feature": "dvr",
+      "layout": "masterDetail",
+      "enabledForClient": true,
+      "controller": "DvrFeatureController",
+      "focusPolicy": "platform",
+      "regionCount": 5,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 5,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 2,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "tabs",
+          "widget": "DvrTabSelector",
+          "variant": "segmented",
+          "role": "tabs",
+          "itemCount": 3,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "recordings",
+          "widget": "DvrRecordingList",
+          "variant": "posterRows",
+          "role": "recordings",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "schedule",
+          "widget": "DvrScheduleTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "rules",
+          "widget": "DvrRuleList",
+          "variant": "compactRows",
+          "role": "rules",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "detail",
+          "widget": "DvrDetailPane",
+          "variant": "sidePanel",
+          "role": "detail",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "appleTv": {
+      "surface": "dvr",
+      "feature": "dvr",
+      "layout": "tabbedRows",
+      "enabledForClient": true,
+      "controller": "DvrFeatureController",
+      "focusPolicy": "dpad",
+      "regionCount": 5,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 5,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 2,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "tabs",
+          "widget": "DvrTabSelector",
+          "variant": "segmented",
+          "role": "tabs",
+          "itemCount": 3,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "recordings",
+          "widget": "DvrRecordingList",
+          "variant": "posterRows",
+          "role": "recordings",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "schedule",
+          "widget": "DvrScheduleTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "rules",
+          "widget": "DvrRuleList",
+          "variant": "compactRows",
+          "role": "rules",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "detail",
+          "widget": "DvrDetailPane",
+          "variant": "sidePanel",
+          "role": "detail",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "androidTv": {
+      "surface": "dvr",
+      "feature": "dvr",
+      "layout": "tabbedRows",
+      "enabledForClient": true,
+      "controller": "DvrFeatureController",
+      "focusPolicy": "dpad",
+      "regionCount": 5,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 5,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 2,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "tabs",
+          "widget": "DvrTabSelector",
+          "variant": "segmented",
+          "role": "tabs",
+          "itemCount": 3,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "recordings",
+          "widget": "DvrRecordingList",
+          "variant": "posterRows",
+          "role": "recordings",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "schedule",
+          "widget": "DvrScheduleTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "rules",
+          "widget": "DvrRuleList",
+          "variant": "compactRows",
+          "role": "rules",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "detail",
+          "widget": "DvrDetailPane",
+          "variant": "sidePanel",
+          "role": "detail",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "ipad": {
+      "surface": "dvr",
+      "feature": "dvr",
+      "layout": "masterDetail",
+      "enabledForClient": true,
+      "controller": "DvrFeatureController",
+      "focusPolicy": "touch",
+      "regionCount": 5,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 5,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 2,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "tabs",
+          "widget": "DvrTabSelector",
+          "variant": "segmented",
+          "role": "tabs",
+          "itemCount": 3,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "recordings",
+          "widget": "DvrRecordingList",
+          "variant": "posterRows",
+          "role": "recordings",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "schedule",
+          "widget": "DvrScheduleTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "rules",
+          "widget": "DvrRuleList",
+          "variant": "compactRows",
+          "role": "rules",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "detail",
+          "widget": "DvrDetailPane",
+          "variant": "sidePanel",
+          "role": "detail",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "androidTablet": {
+      "surface": "dvr",
+      "feature": "dvr",
+      "layout": "masterDetail",
+      "enabledForClient": true,
+      "controller": "DvrFeatureController",
+      "focusPolicy": "touch",
+      "regionCount": 5,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 5,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 2,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "tabs",
+          "widget": "DvrTabSelector",
+          "variant": "segmented",
+          "role": "tabs",
+          "itemCount": 3,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "recordings",
+          "widget": "DvrRecordingList",
+          "variant": "posterRows",
+          "role": "recordings",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "schedule",
+          "widget": "DvrScheduleTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "rules",
+          "widget": "DvrRuleList",
+          "variant": "compactRows",
+          "role": "rules",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "detail",
+          "widget": "DvrDetailPane",
+          "variant": "sidePanel",
+          "role": "detail",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    }
+  }
+}

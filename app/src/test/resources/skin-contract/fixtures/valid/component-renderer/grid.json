@@ -1,0 +1,50 @@
+{
+  "id": "gridRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "grid",
+    "id": "libraryGrid",
+    "variant": "posterGrid",
+    "props": {
+      "minItemWidth": 180,
+      "pageSize": 40
+    }
+  },
+  "data": {
+    "title": "Movies",
+    "items": [
+      {
+        "id": "m1",
+        "title": "Arrival"
+      },
+      {
+        "id": "m2",
+        "title": "Dune"
+      },
+      {
+        "id": "m3",
+        "title": "Heat"
+      },
+      {
+        "id": "m4",
+        "title": "Moonlight"
+      }
+    ]
+  },
+  "snapshot": {
+    "type": "grid",
+    "variant": "posterGrid",
+    "role": "grid",
+    "itemCount": 4,
+    "primaryText": "Movies",
+    "fallbackUsed": false,
+    "supportsFocus": false
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "heroRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "hero",
+    "id": "homeHero",
+    "variant": "cinematicBackdrop",
+    "props": {
+      "gradient": "leftAndBottom",
+      "showPrimaryAction": true
+    }
+  },
+  "data": {
+    "title": "The Expanse",
+    "subtitle": "Continue watching",
+    "description": "A missing person case becomes a system-wide conspiracy.",
+    "backdropImage": {
+      "url": "/fixtures/backdrops/expanse.jpg",
+      "kind": "backdrop",
+      "alt": "The Expanse backdrop"
+    },
+    "actions": [
+      {
+        "id": "resume",
+        "label": "Resume",
+        "style": "primary",
+        "enabled": true
+      },
+      {
+        "id": "more",
+        "label": "More",
+        "style": "secondary",
+        "enabled": true
+      }
+    ]
+  },
+  "snapshot": {
+    "type": "hero",
+    "variant": "cinematicBackdrop",
+    "role": "hero",
+    "itemCount": 1,
+    "primaryText": "The Expanse",
+    "actionCount": 2,
+    "fallbackUsed": false,
+    "supportsFocus": true
+  }
+}

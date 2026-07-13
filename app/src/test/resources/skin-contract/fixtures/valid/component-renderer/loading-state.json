@@ -1,0 +1,33 @@
+{
+  "id": "loadingStateRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "loadingState",
+    "id": "loadingGrid",
+    "variant": "skeleton",
+    "props": {
+      "rows": 6
+    }
+  },
+  "data": {
+    "message": "Loading",
+    "rows": 6,
+    "icon": "loading"
+  },
+  "snapshot": {
+    "type": "loadingState",
+    "variant": "skeleton",
+    "role": "state",
+    "itemCount": 6,
+    "primaryText": "Loading",
+    "fallbackUsed": false,
+    "supportsFocus": false
+  }
+}

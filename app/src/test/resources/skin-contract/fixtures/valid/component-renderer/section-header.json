@@ -1,0 +1,32 @@
+{
+  "id": "sectionHeaderRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "sectionHeader",
+    "id": "recentlyAddedHeader",
+    "variant": "withAction",
+    "props": {
+      "align": "leading"
+    }
+  },
+  "data": {
+    "title": "Recently Added",
+    "subtitle": "Fresh from your libraries"
+  },
+  "snapshot": {
+    "type": "sectionHeader",
+    "variant": "withAction",
+    "role": "header",
+    "itemCount": 0,
+    "primaryText": "Recently Added",
+    "fallbackUsed": false,
+    "supportsFocus": false
+  }
+}

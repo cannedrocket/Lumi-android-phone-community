@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LUMI</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="login_success">Login successful</string>
+    <string name="login_failed">Login failed</string>
+    <string name="account_sign_in_denied">Sign-in is not allowed for this account. Please contact your server administrator.</string>
+    <string name="invalid_credentials">Invalid username or password</string>
+    <string name="user_not_found">User not found</string>
+    <string name="register_success">Registration successful</string>
+    <string name="logout">Logout</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="has_account">Already have an account?</string>
+    <string name="client_login">Client Login</string>
+    <string name="client_login_subtitle">Enter the PIN shown in the server console, or scan a QR code.</string>
+    <string name="client_login_pin">Sign in with PIN</string>
+    <string name="pin_placeholder">000 000</string>
+    <string name="sign_in_with_pin">Sign in with PIN</string>
+    <string name="scan_qr_code">Scan QR Code</string>
+    <string name="scan_tv_login_qr">Scan TV Login QR Code</string>
+    <string name="scan_tv_login_qr_hint">Scan the QR code on the Apple TV or Android TV login page to authorize that TV.</string>
+    <string name="tv_login_code">TV Login Code</string>
+    <string name="tv_login_code_placeholder">123 456 789</string>
+    <string name="authorize_tv_login_code">Authorize TV</string>
+    <string name="enter_tv_login_code">Please enter the 9-digit TV login code</string>
+    <string name="tv_login_authorized">TV login authorized</string>
+    <string name="tv_login_qr_invalid">This QR code is not a valid LUMI TV login code</string>
+    <string name="tv_login_server_mismatch">This TV QR code belongs to another server. Make sure this device is connected to the same LUMI server.</string>
+    <string name="tv_login_qr_verification_failed">QR code scanned, but TV login authorization failed. Refresh the QR code on the TV login screen and try again.</string>
+    <string name="advanced">Advanced</string>
+    <string name="advanced_settings">Advanced Settings</string>
+    <string name="advanced_login">Advanced Login</string>
+    <string name="selected_server">Selected Server</string>
+    <string name="pin_requires_server">PIN login is enabled after one server is selected. Open Advanced if no server or multiple servers are found.</string>
+    <string name="local_server_status_scanning">Scanning for local servers…</string>
+    <string name="local_server_status_none">No server found. Open Advanced to enter a server manually.</string>
+    <string name="local_server_status_multiple">Multiple servers found. Open Advanced to choose one.</string>
+    <string name="manual_server">Manual Server</string>
+    <string name="use_this_server">Use This Server</string>
+    <string name="password_login">Password Login</string>
+    <string name="or_divider">OR</string>
+    <string name="enter_client_pin">Please enter a 6-digit PIN</string>
+    <string name="invalid_client_pin">PIN is invalid or expired</string>
+    <string name="qr_invalid">This QR code is not a valid LUMI client login code</string>
+    <string name="qr_login_verification_failed">QR code scanned, but login verification failed. Refresh the QR code in the server console and try again.</string>
+    <string name="qr_different_server_title">Use QR Server?</string>
+    <string name="qr_different_server_message">This QR code points to a different server. Continue with the QR code server?</string>
+    <string name="continue_login">Continue</string>
+    <string name="qr_camera_permission_required">Camera permission is required to scan the QR code.</string>
+    <string name="qr_camera_permission_denied">Camera permission was denied.</string>
+    <string name="qr_scan_failed">QR scan failed</string>
+    <string name="appium_qr_injection_title">Appium QR Injection</string>
+    <string name="appium_qr_payload">QR payload</string>
+    <string name="appium_qr_inject">Inject QR</string>
+
+    <!-- Server Discovery -->
+    <string name="lan_servers">LAN Servers</string>
+    <string name="nickname">Nickname</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+    <string name="back">Back</string>
+
+    <!-- Server Config -->
+    <string name="server_config">Server Configuration</string>
+    <string name="server_address">Server Address</string>
+    <string name="server_address_hint">e.g. http://your-server:3000</string>
+    <string name="connect">Connect</string>
+    <string name="connecting">Connecting…</string>
+    <string name="connection_success">Connection successful</string>
+    <string name="connection_failed">Connection failed</string>
+    <string name="invalid_url">Invalid server address</string>
+    <string name="discovered_servers">Discovered Servers</string>
+    <string name="scanning_network">Scanning network…</string>
+    <string name="no_servers_found">No servers found, enter address manually</string>
+    <string name="or_enter_manually">Or enter address manually</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="movies">Movies</string>
+    <string name="tv_shows">TV Shows</string>
+    <string name="anime">Anime</string>
+    <string name="live_tv">Live TV</string>
+    <string name="poster_wall">Poster Wall</string>
+    <string name="explore">Explore</string>
+    <string name="search">Search</string>
+    <string name="favorites">Favorites</string>
+    <string name="schedule">Schedule</string>
+    <string name="dvr">DVR</string>
+    <string name="collections">Collections</string>
+    <string name="playlists">Playlists</string>
+    <string name="agent">Agent</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="admin">Admin</string>
+    <string name="more">More</string>
+    <string name="coming_soon">Coming Soon</string>
+
+    <!-- Anime -->
+    <string name="anime_all">All</string>
+    <string name="anime_series">Series</string>
+    <string name="anime_movies">Movies / OVA</string>
+    <string name="anime_characters">Characters &amp; Voice Cast</string>
+    <string name="anime_character">Character</string>
+    <string name="anime_voice_actor">Voice Cast</string>
+    <string name="anime_staff">Staff</string>
+    <string name="anime_relations">Related Titles</string>
+    <string name="anime_no_content">No Anime Yet</string>
+    <string name="anime_detail_actions">Detail Actions</string>
+    <string name="cast_to_device">Cast</string>
+
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="save">Save</string>
+    <string name="download">Download</string>
+    <string name="delete">Delete</string>
+    <string name="ok">OK</string>
+    <string name="empty_list">No data available</string>
+    <string name="network_error">Network error, please check server connection</string>
+
+    <!-- Home -->
+    <string name="continue_watching">Continue Watching</string>
+    <string name="recently_added">Recently Added</string>
+    <string name="popular">Popular</string>
+    <string name="trending">Trending</string>
+
+    <string name="more_info">More Info</string>
+
+    <!-- Player -->
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="player_force_landscape">Force landscape</string>
+    <string name="player_lock_controls">Lock controls</string>
+    <string name="player_unlock_controls">Unlock</string>
+    <string name="subtitles">Subtitles</string>
+    <string name="audio_tracks">Audio Tracks</string>
+    <string name="show_spoilers">Show Spoilers</string>
+    <string name="close_subtitle">Close Subtitle</string>
+    <string name="ai_realtime_subtitles">AI Realtime Subtitles</string>
+    <string name="ai_realtime_subtitles_starting">Starting AI subtitles…</string>
+    <string name="ai_realtime_subtitles_error">AI subtitles unavailable</string>
+    <string name="default_audio">Default Audio</string>
+    <string name="audio_track_num">Audio Track %d</string>
+    <string name="subtitle_track_num">Subtitle Track %d</string>
+    <string name="default_label">Default</string>
+    <string name="forced_label">Forced</string>
+    <string name="external_label">External</string>
+    <string name="subtitle_section_embedded">Embedded</string>
+    <string name="subtitle_section_external">External</string>
+    <string name="subtitle_section_ai">AI Subtitles</string>
+    <string name="subtitle_section_search">Search</string>
+    <string name="subtitle_search">Search Subtitles</string>
+    <string name="subtitle_search_external_detail">Find and download external subtitles</string>
+    <string name="subtitle_original_detail">Original subtitles</string>
+    <string name="subtitle_graphic_label">Graphic</string>
+    <string name="subtitle_graphic_burn_detail">Graphic subtitles require burn-in</string>
+    <string name="subtitle_ai_translate_detail">Realtime speech recognition and translation</string>
+    <string name="burn_in_label">🔥 Burn-in</string>
+    <string name="quality">Quality</string>
+    <string name="quality_auto">Auto</string>
+    <string name="up_next">Up Next</string>
+    <string name="paused">Paused</string>
+    <string name="resume_playback">Resume from %s</string>
+    <string name="play_from_start">Play from Start</string>
+
+    <!-- Browse -->
+    <string name="filter">Filter</string>
+    <string name="all_content">All</string>
+
+    <!-- Media Detail -->
+    <string name="overview">Overview</string>
+    <string name="no_plot_available">Plot unavailable</string>
+    <string name="cast">Cast</string>
+    <string name="seasons">Seasons</string>
+    <string name="episodes">Episodes</string>
+    <string name="season_number">Season %d</string>
+    <string name="episode_number">Episode %d</string>
+    <string name="similar">Similar</string>
+    <string name="mark_watched">Mark as Watched</string>
+    <string name="mark_unwatched">Mark as Unwatched</string>
+    <string name="add_favorite">Add to Favorites</string>
+    <string name="remove_favorite">Remove from Favorites</string>
+    <string name="identify">Identify</string>
+    <string name="delete_confirm_title">Delete Confirmation</string>
+    <string name="delete_movie_confirm">Are you sure you want to delete \"%s\"? This will also delete all associated files.</string>
+    <string name="delete_tvshow_confirm">Are you sure you want to delete \"%s\"? This will also delete all seasons, episodes and associated files.</string>
+    <string name="deleting">Deleting…</string>
+    <string name="delete_success">Deleted successfully</string>
+    <string name="delete_failed">Delete failed</string>
+    <string name="delete_partial_error">Deleted %1$d files, but encountered some errors:\n%2$s</string>
+    <string name="identify_title">Identify Media</string>
+    <string name="identify_search_hint">Search title…</string>
+    <string name="identify_searching">Searching…</string>
+    <string name="identify_no_results">No results found</string>
+    <string name="identify_updating">Updating metadata…</string>
+    <string name="identify_success">Metadata updated successfully</string>
+    <string name="identify_failed">Metadata update failed</string>
+    <string name="media_info">Media Info</string>
+    <string name="media_details">Media Details</string>
+    <string name="trailers">Trailers</string>
+    <string name="play_trailer">Play Trailer</string>
+    <string name="online_trailer">Online Trailer</string>
+    <string name="local_trailer">Local Trailer</string>
+    <string name="extras">Extras</string>
+    <string name="play_extra">Play</string>
+    <string name="extra_type_behind_the_scenes">Behind the Scenes</string>
+    <string name="extra_type_deleted_scenes">Deleted Scenes</string>
+    <string name="extra_type_interview">Interview</string>
+    <string name="extra_type_scene">Scene</string>
+    <string name="extra_type_sample">Sample</string>
+    <string name="extra_type_short">Short</string>
+    <string name="extra_type_featurette">Featurette</string>
+    <string name="extra_type_clip">Clip</string>
+    <string name="extra_type_special">Special</string>
+    <string name="extra_type_blooper">Blooper</string>
+    <string name="extra_type_gag_reel">Gag Reel</string>
+    <string name="extra_type_alternate_ending">Alternate Ending</string>
+    <string name="extra_type_theme_song">Theme Song</string>
+    <string name="extra_type_theme_video">Theme Video</string>
+    <string name="extra_type_theme_music">Theme Music</string>
+    <string name="extra_type_backdrop">Backdrop</string>
+    <string name="video_info">Video</string>
+    <string name="audio_info">Audio Tracks</string>
+    <string name="subtitle_info">Subtitle Tracks</string>
+    <string name="file_info">File Info</string>
+    <string name="resolution">Resolution</string>
+    <string name="codec">Codec</string>
+    <string name="audio_channels">Channels</string>
+    <string name="file_size">Size</string>
+    <string name="bitrate">Bitrate</string>
+    <string name="version">Version</string>
+    <string name="episode_count">%d episodes</string>
+    <string name="crew">Crew</string>
+    <string name="directors">Directors</string>
+    <string name="writers">Writers</string>
+    <string name="producers">Producers</string>
+    <string name="dimension">Dimension</string>
+    <string name="container_format">Container</string>
+    <string name="file_name">File</string>
+    <string name="storage">Storage</string>
+    <string name="duration">Duration</string>
+    <string name="continue_episode">Continue S%1$dE%2$d</string>
+    <string name="next_episode">Next S%1$dE%2$d</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search movies, TV shows…</string>
+    <string name="search_empty">No results found</string>
+    <string name="search_history">Search History</string>
+    <string name="clear_history">Clear History</string>
+
+    <!-- Live TV -->
+    <string name="channels">Channels</string>
+    <string name="epg_guide">TV Guide</string>
+    <string name="no_program">No program info</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="all_channels">All Channels</string>
+    <string name="all_libraries">All</string>
+    <string name="channel_groups">Groups</string>
+    <string name="no_channels">No channels available</string>
+    <string name="live_now">LIVE</string>
+    <string name="timeshift">Timeshift</string>
+    <string name="back_to_live">LIVE</string>
+    <string name="live_playback_timeout">Playback timed out. Switch channel or try again.</string>
+    <string name="live_playback_timeout_retrying">Playback timeout, trying fallback stream…</string>
+
+    <!-- DVR -->
+    <string name="recordings">Recordings</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="completed">Completed</string>
+    <string name="scheduled">Scheduled</string>
+    <string name="recording">Recording</string>
+    <string name="failed">Failed</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="no_recordings">No recordings</string>
+    <string name="recording_count">%d recordings</string>
+    <string name="dvr_active">Active</string>
+    <string name="dvr_scheduled">Scheduled: %d</string>
+    <string name="dvr_completed">Completed: %d</string>
+
+    <!-- Playlists -->
+    <string name="my_playlists">My Playlists</string>
+    <string name="public_playlists">Public Playlists</string>
+    <string name="no_playlists">No playlists</string>
+    <string name="playlist_items">%d items</string>
+    <string name="create_playlist">Create Playlist</string>
+
+    <!-- Explore -->
+    <string name="explore_search_hint">Search torrents…</string>
+    <string name="explore_no_results">No results found</string>
+    <string name="seeders">Seeders</string>
+    <string name="leechers">Leechers</string>
+    <string name="category_all">All</string>
+    <string name="category_movies">Movies</string>
+    <string name="category_tv">TV</string>
+    <string name="category_anime">Anime</string>
+    <string name="category_music">Music</string>
+
+    <!-- Agent -->
+    <string name="new_chat">New Chat</string>
+    <string name="send_message">Send</string>
+    <string name="agent_thinking">Thinking…</string>
+    <string name="agent_welcome">How can I help you today?</string>
+    <string name="no_sessions">No chat sessions</string>
+    <string name="type_message">Type a message…</string>
+
+    <!-- Poster Wall -->
+    <string name="poster_wall_title">Poster Wall</string>
+    <string name="filter_all">All</string>
+    <string name="filter_movies">Movies</string>
+    <string name="filter_tv_shows">TV Shows</string>
+
+    <!-- Schedule / EPG -->
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="no_programs">No programs</string>
+    <string name="record">Record</string>
+
+    <!-- Errors -->
+    <string name="error_unauthorized">Session expired, please login again</string>
+    <string name="error_server">Server error</string>
+    <string name="error_not_found">Resource not found</string>
+
+    <!-- Filter Dialog -->
+    <string name="close">Close</string>
+    <string name="filter_sort">Sort</string>
+    <string name="filter_status">Status</string>
+    <string name="filter_genre">Genre</string>
+    <string name="filter_decade">Decade</string>
+    <string name="filter_region">Region</string>
+    <string name="filter_resolution">Resolution</string>
+    <string name="filter_audio_language">Audio Language</string>
+    <string name="filter_subtitle_language">Subtitle Language</string>
+    <string name="filter_apply">Apply</string>
+    <string name="filter_clear">Clear</string>
+    
+    <!-- Sort Options -->
+    <string name="filter_recently_added">Recently Added</string>
+    <string name="filter_earliest_added">Earliest Added</string>
+    <string name="filter_newest_release">Newest Release</string>
+    <string name="filter_earliest_release">Earliest Release</string>
+    <string name="filter_title_az">Title A-Z</string>
+    <string name="filter_title_za">Title Z-A</string>
+    <string name="filter_rating_high">Rating High to Low</string>
+    <string name="filter_rating_low">Rating Low to High</string>
+    <string name="filter_year_newest">Year Newest</string>
+    <string name="filter_year_oldest">Year Oldest</string>
+    
+    <!-- Watch Status Options -->
+    <string name="filter_all_status">All</string>
+    <string name="filter_unwatched">Unwatched</string>
+    <string name="filter_in_progress">In Progress</string>
+    <string name="filter_watched">Watched</string>
+    
+    <!-- Decade Options -->
+    <string name="filter_all_decades">All Decades</string>
+    <string name="decade_2020s">2020s</string>
+    <string name="decade_2010s">2010s</string>
+    <string name="decade_2000s">2000s</string>
+    <string name="decade_1990s">1990s</string>
+    <string name="decade_1980s">1980s</string>
+    <string name="decade_1970s">1970s</string>
+    <string name="decade_1960s">1960s</string>
+    <string name="decade_1950s">1950s</string>
+    <string name="decade_1940s">1940s</string>
+    <string name="decade_older">Older</string>
+    
+    <!-- Resolution Options -->
+    <string name="filter_all_resolutions">All Resolutions</string>
+    <string name="resolution_4k">4K</string>
+    <string name="resolution_1080p">1080p</string>
+    <string name="resolution_720p">720p</string>
+    <string name="resolution_480p">480p</string>
+    
+    <!-- Region Options -->
+    <string name="filter_all_regions">All Regions</string>
+    <string name="region_usa">United States</string>
+    <string name="region_uk">United Kingdom</string>
+    <string name="region_china">China</string>
+    <string name="region_japan">Japan</string>
+    <string name="region_south_korea">South Korea</string>
+    <string name="region_france">France</string>
+    <string name="region_germany">Germany</string>
+    <string name="region_india">India</string>
+    <string name="region_canada">Canada</string>
+    <string name="region_australia">Australia</string>
+    <string name="region_hong_kong">Hong Kong</string>
+    <string name="region_taiwan">Taiwan</string>
+    <string name="region_thailand">Thailand</string>
+    <string name="region_spain">Spain</string>
+    <string name="region_italy">Italy</string>
+    <string name="region_russia">Russia</string>
+    
+    <!-- Language Options -->
+    <string name="language_zh">Chinese</string>
+    <string name="language_en">English</string>
+    <string name="language_ja">Japanese</string>
+    <string name="language_ko">Korean</string>
+    <string name="language_fr">French</string>
+    <string name="language_de">German</string>
+    <string name="language_es">Spanish</string>
+    <string name="language_ru">Russian</string>
+    
+    <!-- Genre Options (Movie) -->
+    <string name="filter_all_genres">All Genres</string>
+    <string name="genre_action">Action</string>
+    <string name="genre_adventure">Adventure</string>
+    <string name="genre_animation">Animation</string>
+    <string name="genre_comedy">Comedy</string>
+    <string name="genre_crime">Crime</string>
+    <string name="genre_documentary">Documentary</string>
+    <string name="genre_drama">Drama</string>
+    <string name="genre_family">Family</string>
+    <string name="genre_fantasy">Fantasy</string>
+    <string name="genre_history">History</string>
+    <string name="genre_horror">Horror</string>
+    <string name="genre_music">Music</string>
+    <string name="genre_mystery">Mystery</string>
+    <string name="genre_romance">Romance</string>
+    <string name="genre_sci_fi">Science Fiction</string>
+    <string name="genre_thriller">Thriller</string>
+    <string name="genre_war">War</string>
+    <string name="genre_western">Western</string>
+    
+    <!-- Genre Options (TV Show) -->
+    <string name="genre_action_adventure">Action &amp; Adventure</string>
+    <string name="genre_kids">Kids</string>
+    <string name="genre_news">News</string>
+    <string name="genre_reality">Reality</string>
+    <string name="genre_scifi_fantasy">Sci-Fi &amp; Fantasy</string>
+    <string name="genre_soap">Soap</string>
+    <string name="genre_talk">Talk</string>
+    <string name="genre_war_politics">War &amp; Politics</string>
+
+    <string name="person_biography">Biography</string>
+    <string name="person_known_for">Known For</string>
+    <string name="person_filmography">Filmography</string>
+    <string name="person_born">Born</string>
+    <string name="person_died">Died</string>
+    <string name="person_age_format">(%d years old)</string>
+    <string name="person_age_years">years old</string>
+    <string name="person_all_types">All</string>
+    <string name="person_movies">Movies</string>
+    <string name="person_tv_shows">TV Shows</string>
+    <string name="person_in_library">In Library</string>
+    <string name="person_sort_newest">Newest</string>
+    <string name="person_sort_oldest">Oldest</string>
+    <string name="person_no_matching_works">No matching works</string>
+    <string name="person_show_more">Show More</string>
+    <string name="person_show_less">Show Less</string>
+    <string name="skin_feature_unavailable">Skin feature surface unavailable</string>
+    <string name="skin_feature_player">Player</string>
+    <string name="skin_feature_query">Query</string>
+    <string name="skin_feature_filters">Filters</string>
+    <string name="skin_feature_sort">Sort</string>
+    <string name="skin_feature_results">Results</string>
+    <string name="skin_feature_timeline">Timeline</string>
+    <string name="skin_feature_tabs">Tabs</string>
+    <string name="skin_feature_rules">Rules</string>
+    <string name="skin_feature_detail">Detail</string>
+    <string name="skin_feature_overlay">Overlay</string>
+    <string name="skin_feature_controls">Controls</string>
+    <string name="offline_files">Offline files</string>
+    <string name="converted_files">Converted files</string>
+    <string name="dvr_files">DVR files</string>
+    <string name="no_offline_files">No offline files</string>
+    <string name="create_conversion">Convert</string>
+    <string name="convert_range">Range</string>
+    <string name="convert_current_season">Current season (Season %d)</string>
+    <string name="convert_full_series">Full series</string>
+    <string name="convert_unwatched_only">Unwatched only</string>
+    <string name="download_converted_file">Download converted file</string>
+    <string name="download_complete_message">Download complete: %1$s</string>
+    <string name="download_status_ready">Ready</string>
+    <string name="download_status_processing">Processing</string>
+    <string name="download_status_unavailable">Unavailable</string>
+    <string name="download_status_queued">Queued</string>
+    <string name="download_status_downloading">Downloading</string>
+    <string name="download_status_paused">Paused</string>
+    <string name="download_status_completed">Downloaded</string>
+    <string name="download_status_failed">Failed</string>
+</resources>

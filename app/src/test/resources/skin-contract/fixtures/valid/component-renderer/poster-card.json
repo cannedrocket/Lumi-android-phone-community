@@ -1,0 +1,41 @@
+{
+  "id": "posterCardRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "posterCard",
+    "id": "posterCardDefault",
+    "variant": "focusTitle",
+    "props": {
+      "showTitle": true,
+      "showYear": true,
+      "progressPlacement": "bottom",
+      "artworkAspectRatio": "poster"
+    }
+  },
+  "data": {
+    "title": "Arrival",
+    "subtitle": "2016 · PG-13",
+    "progress": 0.42,
+    "image": {
+      "url": "/fixtures/posters/arrival.jpg",
+      "kind": "poster",
+      "alt": "Arrival poster"
+    }
+  },
+  "snapshot": {
+    "type": "posterCard",
+    "variant": "focusTitle",
+    "role": "card",
+    "itemCount": 1,
+    "primaryText": "Arrival",
+    "fallbackUsed": false,
+    "supportsFocus": true
+  }
+}

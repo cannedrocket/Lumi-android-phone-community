@@ -1,0 +1,285 @@
+{
+  "id": "epgGuideFeatureShell",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "surface": {
+    "surface": "epgGuide",
+    "kind": "feature",
+    "feature": "liveTvGuide",
+    "enabledForClient": true,
+    "layout": {
+      "web": "channelTimeline",
+      "macos": "channelTimeline",
+      "appleTv": "channelTimeline",
+      "androidTv": "channelTimeline",
+      "ipad": "channelTimeline",
+      "androidTablet": "channelTimeline"
+    },
+    "requiredCapabilities": [
+      "feature.epgGuide.channelTimeline.v1"
+    ],
+    "regions": {
+      "channels": {
+        "widget": "LiveChannelList",
+        "variant": "guideRows"
+      },
+      "guide": {
+        "widget": "EpgTimeline",
+        "variant": "channelTimeline",
+        "props": {
+          "hourWindow": 6,
+          "showChannelLogos": true,
+          "compactRows": false
+        }
+      }
+    }
+  },
+  "snapshots": {
+    "web": {
+      "surface": "epgGuide",
+      "feature": "liveTvGuide",
+      "layout": "channelTimeline",
+      "enabledForClient": true,
+      "controller": "LiveTvFeatureController",
+      "focusPolicy": "platform",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 1,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "channels",
+          "widget": "LiveChannelList",
+          "variant": "guideRows",
+          "role": "channels",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "guide",
+          "widget": "EpgTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "macos": {
+      "surface": "epgGuide",
+      "feature": "liveTvGuide",
+      "layout": "channelTimeline",
+      "enabledForClient": true,
+      "controller": "LiveTvFeatureController",
+      "focusPolicy": "platform",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 1,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "channels",
+          "widget": "LiveChannelList",
+          "variant": "guideRows",
+          "role": "channels",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "guide",
+          "widget": "EpgTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "appleTv": {
+      "surface": "epgGuide",
+      "feature": "liveTvGuide",
+      "layout": "channelTimeline",
+      "enabledForClient": true,
+      "controller": "LiveTvFeatureController",
+      "focusPolicy": "dpad",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 1,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "channels",
+          "widget": "LiveChannelList",
+          "variant": "guideRows",
+          "role": "channels",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "guide",
+          "widget": "EpgTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "androidTv": {
+      "surface": "epgGuide",
+      "feature": "liveTvGuide",
+      "layout": "channelTimeline",
+      "enabledForClient": true,
+      "controller": "LiveTvFeatureController",
+      "focusPolicy": "dpad",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 1,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "channels",
+          "widget": "LiveChannelList",
+          "variant": "guideRows",
+          "role": "channels",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "guide",
+          "widget": "EpgTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "ipad": {
+      "surface": "epgGuide",
+      "feature": "liveTvGuide",
+      "layout": "channelTimeline",
+      "enabledForClient": true,
+      "controller": "LiveTvFeatureController",
+      "focusPolicy": "touch",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 1,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "channels",
+          "widget": "LiveChannelList",
+          "variant": "guideRows",
+          "role": "channels",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "guide",
+          "widget": "EpgTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "androidTablet": {
+      "surface": "epgGuide",
+      "feature": "liveTvGuide",
+      "layout": "channelTimeline",
+      "enabledForClient": true,
+      "controller": "LiveTvFeatureController",
+      "focusPolicy": "touch",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": true,
+        "timelineHourWindow": 6,
+        "listRegionCount": 1,
+        "listVirtualized": true
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "channels",
+          "widget": "LiveChannelList",
+          "variant": "guideRows",
+          "role": "channels",
+          "itemCount": 0,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "guide",
+          "widget": "EpgTimeline",
+          "variant": "channelTimeline",
+          "role": "timeline",
+          "itemCount": 6,
+          "propCount": 3,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    }
+  }
+}

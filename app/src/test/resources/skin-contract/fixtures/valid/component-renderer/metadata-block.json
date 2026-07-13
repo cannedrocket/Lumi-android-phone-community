@@ -1,0 +1,57 @@
+{
+  "id": "metadataBlockRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "metadataBlock",
+    "id": "movieMetadata",
+    "variant": "badges",
+    "props": {
+      "fields": [
+        "year",
+        "runtime",
+        "rating",
+        "genres"
+      ]
+    }
+  },
+  "data": {
+    "metadata": [
+      {
+        "id": "year",
+        "label": "Year",
+        "value": "2017"
+      },
+      {
+        "id": "runtime",
+        "label": "Runtime",
+        "value": "164 min"
+      },
+      {
+        "id": "rating",
+        "label": "Rating",
+        "value": "8.0"
+      },
+      {
+        "id": "genres",
+        "label": "Genres",
+        "value": "Sci-Fi"
+      }
+    ]
+  },
+  "snapshot": {
+    "type": "metadataBlock",
+    "variant": "badges",
+    "role": "metadata",
+    "itemCount": 4,
+    "primaryText": "2017",
+    "fallbackUsed": false,
+    "supportsFocus": false
+  }
+}

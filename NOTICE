@@ -1,0 +1,24 @@
+LUMI Android Community
+Copyright (c) 2026 Canned Rocket
+
+This project is licensed under the MIT License. See LICENSE.
+
+Third-party components are licensed by their respective authors. Major
+dependencies used by this Android client include:
+
+- Android Gradle Plugin, AndroidX, Jetpack Compose, Media3, Room, DataStore,
+  CameraX, and ML Kit Barcode Scanning components under their respective
+  Google/Android open-source licenses, primarily Apache License 2.0.
+- Kotlin, kotlinx.coroutines, and kotlinx.serialization under Apache License 2.0.
+- Dagger/Hilt under Apache License 2.0.
+- OkHttp and MockWebServer under Apache License 2.0.
+- Coil under Apache License 2.0.
+- MockK under Apache License 2.0.
+- JUnit under Eclipse Public License 1.0.
+- Gradle wrapper scripts under Apache License 2.0.
+- FFmpeg headers and shared libraries under the applicable FFmpeg project
+  licenses for the bundled build configuration.
+
+Generated build output, local signing material, local.properties, IDE state,
+and machine-specific configuration are intentionally excluded from source
+control.

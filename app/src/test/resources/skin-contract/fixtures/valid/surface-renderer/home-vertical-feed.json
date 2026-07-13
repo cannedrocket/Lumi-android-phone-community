@@ -1,0 +1,149 @@
+{
+  "id": "homeVerticalFeed",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "surface": {
+    "surface": "home",
+    "kind": "presentation",
+    "layout": "verticalFeed",
+    "enabledForClient": true,
+    "requiredCapabilities": [
+      "surface.home.verticalFeed.v1",
+      "component.hero.v1",
+      "component.hero.cinematicBackdrop.v1",
+      "component.rail.v1"
+    ],
+    "nodes": [
+      {
+        "id": "homeHero",
+        "type": "hero",
+        "variant": "cinematicBackdrop",
+        "dataSource": "heroItems",
+        "limit": 5,
+        "component": {
+          "type": "hero",
+          "id": "homeHeroComponent",
+          "variant": "cinematicBackdrop",
+          "props": {
+            "autoplay": true,
+            "intervalMs": 8000,
+            "gradient": "leftAndBottom"
+          }
+        }
+      },
+      {
+        "id": "continueWatching",
+        "type": "rail",
+        "variant": "continueWatching",
+        "titleKey": "home.continueWatching",
+        "dataSource": "continueWatching",
+        "limit": 12
+      },
+      {
+        "id": "recentlyAdded",
+        "type": "rail",
+        "variant": "posterRail",
+        "titleKey": "home.recentlyAdded",
+        "dataSource": "recentlyAdded",
+        "limit": 20
+      }
+    ]
+  },
+  "data": {
+    "titles": {
+      "home.continueWatching": "Continue Watching",
+      "home.recentlyAdded": "Recently Added"
+    },
+    "dataSources": {
+      "heroItems": [
+        {
+          "id": "hero1",
+          "title": "The Long Light",
+          "subtitle": "2026 • 4K",
+          "backdropImage": {
+            "url": "/fixtures/backdrops/the-long-light.jpg",
+            "kind": "backdrop",
+            "alt": "The Long Light backdrop"
+          }
+        }
+      ],
+      "continueWatching": [
+        {
+          "id": "cw1",
+          "title": "Arrival",
+          "subtitle": "42% watched"
+        },
+        {
+          "id": "cw2",
+          "title": "Severance",
+          "subtitle": "Episode 4"
+        }
+      ],
+      "recentlyAdded": [
+        {
+          "id": "ra1",
+          "title": "Foundation",
+          "subtitle": "Season 2"
+        },
+        {
+          "id": "ra2",
+          "title": "Station Eleven",
+          "subtitle": "Limited Series"
+        },
+        {
+          "id": "ra3",
+          "title": "Past Lives",
+          "subtitle": "Movie"
+        }
+      ]
+    }
+  },
+  "snapshot": {
+    "surface": "home",
+    "layout": "verticalFeed",
+    "enabledForClient": true,
+    "nodeCount": 3,
+    "fallbackUsed": false,
+    "renderedNodes": [
+      {
+        "id": "homeHero",
+        "type": "hero",
+        "variant": "cinematicBackdrop",
+        "dataSource": "heroItems",
+        "limit": 5,
+        "itemCount": 1,
+        "primaryText": "The Long Light",
+        "fallbackUsed": false,
+        "supportsFocus": true
+      },
+      {
+        "id": "continueWatching",
+        "type": "rail",
+        "variant": "continueWatching",
+        "dataSource": "continueWatching",
+        "limit": 12,
+        "itemCount": 2,
+        "primaryText": "Continue Watching",
+        "fallbackUsed": false,
+        "supportsFocus": false
+      },
+      {
+        "id": "recentlyAdded",
+        "type": "rail",
+        "variant": "posterRail",
+        "dataSource": "recentlyAdded",
+        "limit": 20,
+        "itemCount": 3,
+        "primaryText": "Recently Added",
+        "fallbackUsed": false,
+        "supportsFocus": false
+      }
+    ]
+  }
+}

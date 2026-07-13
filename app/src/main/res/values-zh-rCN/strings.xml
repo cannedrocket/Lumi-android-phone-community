@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LUMI</string>
+
+    <!-- 认证 -->
+    <string name="login">登录</string>
+    <string name="register">注册</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+    <string name="email">邮箱</string>
+    <string name="confirm_password">确认密码</string>
+    <string name="login_success">登录成功</string>
+    <string name="login_failed">登录失败</string>
+    <string name="account_sign_in_denied">此账户不允许登录，请联系服务器管理员</string>
+    <string name="invalid_credentials">用户名或密码错误</string>
+    <string name="user_not_found">用户不存在</string>
+    <string name="register_success">注册成功</string>
+    <string name="logout">退出登录</string>
+    <string name="no_account">还没有账号？</string>
+    <string name="has_account">已有账号？</string>
+    <string name="client_login">客户端登录</string>
+    <string name="client_login_subtitle">输入服务器后台显示的 PIN，或扫描二维码登录。</string>
+    <string name="client_login_pin">使用 PIN 登录</string>
+    <string name="pin_placeholder">000 000</string>
+    <string name="sign_in_with_pin">使用 PIN 登录</string>
+    <string name="scan_qr_code">扫描二维码</string>
+    <string name="scan_tv_login_qr">扫描电视登录二维码</string>
+    <string name="scan_tv_login_qr_hint">扫描 Apple TV 或 Android TV 登录页上的二维码，为电视授权登录。</string>
+    <string name="tv_login_code">电视登录码</string>
+    <string name="tv_login_code_placeholder">123 456 789</string>
+    <string name="authorize_tv_login_code">授权电视登录</string>
+    <string name="enter_tv_login_code">请输入 9 位电视登录码</string>
+    <string name="tv_login_authorized">已授权电视登录</string>
+    <string name="tv_login_qr_invalid">这不是有效的 LUMI 电视登录二维码</string>
+    <string name="tv_login_server_mismatch">这个电视二维码来自另一个服务器，请确认当前设备连接的是同一台 LUMI 服务器。</string>
+    <string name="tv_login_qr_verification_failed">二维码已识别，但电视登录授权失败。请刷新电视登录页二维码后重试。</string>
+    <string name="advanced">高级</string>
+    <string name="advanced_settings">高级设置</string>
+    <string name="advanced_login">高级登录</string>
+    <string name="selected_server">已选择服务器</string>
+    <string name="pin_requires_server">选择一台服务器后才可使用 PIN 登录。如未发现服务器或发现多台服务器，请打开高级设置。</string>
+    <string name="local_server_status_scanning">正在扫描局域网服务器…</string>
+    <string name="local_server_status_none">未发现服务器，请在高级设置中手动输入。</string>
+    <string name="local_server_status_multiple">发现多台服务器，请在高级设置中选择一台。</string>
+    <string name="manual_server">手动服务器</string>
+    <string name="use_this_server">使用这台服务器</string>
+    <string name="password_login">账号密码登录</string>
+    <string name="or_divider">OR</string>
+    <string name="enter_client_pin">请输入 6 位 PIN</string>
+    <string name="invalid_client_pin">PIN 无效或已过期</string>
+    <string name="qr_invalid">这不是有效的 LUMI 客户端登录二维码</string>
+    <string name="qr_login_verification_failed">二维码已识别，但登录验证失败。请刷新服务器后台的二维码后重试。</string>
+    <string name="qr_different_server_title">使用二维码中的服务器？</string>
+    <string name="qr_different_server_message">这个二维码指向另一台服务器。是否继续使用二维码中的服务器登录？</string>
+    <string name="continue_login">继续登录</string>
+    <string name="qr_camera_permission_required">需要相机权限才能扫描二维码。</string>
+    <string name="qr_camera_permission_denied">相机权限已被拒绝。</string>
+    <string name="qr_scan_failed">二维码扫描失败</string>
+    <string name="appium_qr_injection_title">Appium 二维码注入</string>
+    <string name="appium_qr_payload">二维码 payload</string>
+    <string name="appium_qr_inject">注入二维码</string>
+
+    <!-- Server Discovery -->
+    <string name="lan_servers">局域网服务器</string>
+    <string name="nickname">备注名称</string>
+    <string name="online">在线</string>
+    <string name="offline">离线</string>
+    <string name="back">返回</string>
+
+    <!-- 服务器配置 -->
+    <string name="server_config">服务器配置</string>
+    <string name="server_address">服务器地址</string>
+    <string name="server_address_hint">例如: http://your-server:3000</string>
+    <string name="connect">连接</string>
+    <string name="connecting">连接中…</string>
+    <string name="connection_success">连接成功</string>
+    <string name="connection_failed">连接失败</string>
+    <string name="invalid_url">无效的服务器地址</string>
+    <string name="discovered_servers">发现的服务器</string>
+    <string name="scanning_network">正在扫描网络…</string>
+    <string name="no_servers_found">未发现服务器，请手动输入地址</string>
+    <string name="or_enter_manually">或手动输入地址</string>
+
+    <!-- 导航 -->
+    <string name="home">首页</string>
+    <string name="movies">电影</string>
+    <string name="tv_shows">电视剧</string>
+    <string name="anime">动漫</string>
+    <string name="live_tv">直播</string>
+    <string name="poster_wall">海报墙</string>
+    <string name="explore">探索</string>
+    <string name="search">搜索</string>
+    <string name="favorites">收藏</string>
+    <string name="schedule">节目表</string>
+    <string name="dvr">录制</string>
+    <string name="collections">合集</string>
+    <string name="playlists">播放列表</string>
+    <string name="agent">Agent</string>
+    <string name="profile">个人中心</string>
+    <string name="settings">设置</string>
+    <string name="admin">管理</string>
+    <string name="more">更多</string>
+    <string name="coming_soon">即将上线</string>
+
+    <!-- 动漫 -->
+    <string name="anime_all">全部</string>
+    <string name="anime_series">番剧</string>
+    <string name="anime_movies">剧场版 / OVA</string>
+    <string name="anime_characters">角色与声优</string>
+    <string name="anime_character">角色</string>
+    <string name="anime_voice_actor">声优</string>
+    <string name="anime_staff">制作人员</string>
+    <string name="anime_relations">关联作品</string>
+    <string name="anime_no_content">暂无动漫内容</string>
+    <string name="anime_detail_actions">详情操作</string>
+    <string name="cast_to_device">投屏</string>
+
+    <!-- 通用 -->
+    <string name="loading">加载中…</string>
+    <string name="error_occurred">发生错误</string>
+    <string name="retry">重试</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确认</string>
+    <string name="save">保存</string>
+    <string name="download">下载</string>
+    <string name="delete">删除</string>
+    <string name="ok">确定</string>
+    <string name="empty_list">暂无数据</string>
+    <string name="network_error">网络错误，请检查服务器连接</string>
+
+    <!-- 首页 -->
+    <string name="continue_watching">继续观看</string>
+    <string name="recently_added">最近添加</string>
+    <string name="popular">热门推荐</string>
+    <string name="trending">正在流行</string>
+    <string name="more_info">更多信息</string>
+
+    <!-- 播放器 -->
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="player_force_landscape">强制横屏</string>
+    <string name="player_lock_controls">锁定控制</string>
+    <string name="player_unlock_controls">解锁</string>
+    <string name="subtitles">字幕</string>
+    <string name="audio_tracks">音轨</string>
+    <string name="show_spoilers">显示剧透</string>
+    <string name="close_subtitle">关闭字幕</string>
+    <string name="ai_realtime_subtitles">AI 实时字幕</string>
+    <string name="ai_realtime_subtitles_starting">正在启动 AI 字幕…</string>
+    <string name="ai_realtime_subtitles_error">AI 字幕暂不可用</string>
+    <string name="default_audio">默认音轨</string>
+    <string name="audio_track_num">音轨 %d</string>
+    <string name="subtitle_track_num">字幕轨 %d</string>
+    <string name="default_label">默认</string>
+    <string name="forced_label">强制</string>
+    <string name="external_label">外挂</string>
+    <string name="subtitle_section_embedded">内置</string>
+    <string name="subtitle_section_external">外挂</string>
+    <string name="subtitle_section_ai">AI 字幕</string>
+    <string name="subtitle_section_search">字幕搜索</string>
+    <string name="subtitle_search">搜索字幕</string>
+    <string name="subtitle_search_external_detail">在线搜索并下载外挂字幕</string>
+    <string name="subtitle_original_detail">原文字幕</string>
+    <string name="subtitle_graphic_label">图形</string>
+    <string name="subtitle_graphic_burn_detail">图形字幕需要烧录</string>
+    <string name="subtitle_ai_translate_detail">实时识别并转译</string>
+    <string name="burn_in_label">🔥 烧录</string>
+    <string name="quality">画质</string>
+    <string name="quality_auto">自动</string>
+    <string name="up_next">即将播放</string>
+    <string name="paused">已暂停</string>
+    <string name="resume_playback">从 %s 继续播放</string>
+    <string name="play_from_start">从头播放</string>
+
+    <!-- 浏览 -->
+    <string name="filter">筛选</string>
+    <string name="all_content">全部</string>
+
+    <!-- 媒体详情 -->
+    <string name="overview">简介</string>
+    <string name="no_plot_available">暂无剧情</string>
+    <string name="cast">演员</string>
+    <string name="seasons">季</string>
+    <string name="episodes">集</string>
+    <string name="season_number">第 %d 季</string>
+    <string name="episode_number">第 %d 集</string>
+    <string name="similar">相似推荐</string>
+    <string name="mark_watched">标记已观看</string>
+    <string name="mark_unwatched">标记未观看</string>
+    <string name="add_favorite">添加收藏</string>
+    <string name="remove_favorite">取消收藏</string>
+    <string name="crew">主创团队</string>
+    <string name="directors">导演</string>
+    <string name="writers">编剧</string>
+    <string name="producers">制片人</string>
+    <string name="media_info">媒体信息</string>
+    <string name="media_details">媒体详情</string>
+    <string name="trailers">预告片</string>
+    <string name="play_trailer">播放预告片</string>
+    <string name="online_trailer">在线预告片</string>
+    <string name="local_trailer">本地预告片</string>
+    <string name="extras">附加内容</string>
+    <string name="play_extra">播放</string>
+    <string name="extra_type_behind_the_scenes">幕后花絮</string>
+    <string name="extra_type_deleted_scenes">删减片段</string>
+    <string name="extra_type_interview">访谈</string>
+    <string name="extra_type_scene">场景片段</string>
+    <string name="extra_type_sample">样片</string>
+    <string name="extra_type_short">短片</string>
+    <string name="extra_type_featurette">制作特辑</string>
+    <string name="extra_type_clip">剪辑片段</string>
+    <string name="extra_type_special">特别收录</string>
+    <string name="extra_type_blooper">NG 片段</string>
+    <string name="extra_type_gag_reel">搞笑花絮</string>
+    <string name="extra_type_alternate_ending">另一个结局</string>
+    <string name="extra_type_theme_song">主题曲</string>
+    <string name="extra_type_theme_video">背景视频</string>
+    <string name="extra_type_theme_music">主题音乐</string>
+    <string name="extra_type_backdrop">背景素材</string>
+    <string name="video_info">视频</string>
+    <string name="audio_info">音频轨道</string>
+    <string name="subtitle_info">字幕轨道</string>
+    <string name="file_info">文件信息</string>
+    <string name="resolution">分辨率</string>
+    <string name="codec">编码</string>
+    <string name="audio_channels">声道</string>
+    <string name="file_size">大小</string>
+    <string name="bitrate">码率</string>
+    <string name="version">版本</string>
+    <string name="dimension">尺寸</string>
+    <string name="container_format">容器</string>
+    <string name="file_name">文件</string>
+    <string name="duration">时长</string>
+    <string name="continue_episode">继续 S%1$dE%2$d</string>
+    <string name="next_episode">下一集 S%1$dE%2$d</string>
+    <string name="episode_count">%d 集</string>
+    <string name="identify">识别</string>
+    <string name="delete_confirm_title">确认删除</string>
+    <string name="delete_movie_confirm">确定要删除「%s」吗？这将同时删除所有关联文件。</string>
+    <string name="delete_tvshow_confirm">确定要删除「%s」吗？这将同时删除所有季、集和关联文件。</string>
+    <string name="deleting">删除中…</string>
+    <string name="delete_success">删除成功</string>
+    <string name="delete_failed">删除失败</string>
+    <string name="delete_partial_error">已删除 %1$d 个文件，但有部分错误：\n%2$s</string>
+    <string name="identify_title">识别媒体</string>
+    <string name="identify_search_hint">搜索标题…</string>
+    <string name="identify_searching">搜索中…</string>
+    <string name="identify_no_results">未找到结果</string>
+    <string name="identify_updating">正在更新元数据…</string>
+    <string name="identify_success">元数据更新成功</string>
+    <string name="identify_failed">元数据更新失败</string>
+
+    <!-- 搜索 -->
+    <string name="search_hint">搜索电影、电视剧…</string>
+    <string name="search_empty">未找到结果</string>
+    <string name="search_history">搜索历史</string>
+    <string name="clear_history">清除历史</string>
+
+    <!-- 直播 -->
+    <string name="channels">频道</string>
+    <string name="epg_guide">节目指南</string>
+    <string name="no_program">暂无节目信息</string>
+    <string name="now_playing">正在播放</string>
+    <string name="all_channels">全部频道</string>
+    <string name="all_libraries">全部</string>
+    <string name="channel_groups">频道分组</string>
+    <string name="no_channels">暂无可用频道</string>
+    <string name="live_now">直播</string>
+
+    <!-- 录制 -->
+    <string name="recordings">录制列表</string>
+    <string name="upcoming">即将录制</string>
+    <string name="completed">已完成</string>
+    <string name="scheduled">已计划</string>
+    <string name="recording">录制中</string>
+    <string name="failed">失败</string>
+    <string name="cancelled">已取消</string>
+    <string name="no_recordings">暂无录制</string>
+    <string name="recording_count">%d 个录制</string>
+    <string name="dvr_active">进行中</string>
+    <string name="dvr_scheduled">已计划: %d</string>
+    <string name="dvr_completed">已完成: %d</string>
+
+    <!-- 播放列表 -->
+    <string name="my_playlists">我的播放列表</string>
+    <string name="public_playlists">公开播放列表</string>
+    <string name="no_playlists">暂无播放列表</string>
+    <string name="playlist_items">%d 项内容</string>
+    <string name="create_playlist">创建播放列表</string>
+
+    <!-- 探索 -->
+    <string name="explore_search_hint">搜索资源…</string>
+    <string name="explore_no_results">未找到结果</string>
+    <string name="seeders">做种数</string>
+    <string name="leechers">下载数</string>
+    <string name="category_all">全部</string>
+    <string name="category_movies">电影</string>
+    <string name="category_tv">剧集</string>
+    <string name="category_anime">动漫</string>
+    <string name="category_music">音乐</string>
+
+    <!-- Agent -->
+    <string name="new_chat">新对话</string>
+    <string name="send_message">发送</string>
+    <string name="agent_thinking">思考中…</string>
+    <string name="agent_welcome">有什么可以帮助你的？</string>
+    <string name="no_sessions">暂无聊天记录</string>
+    <string name="type_message">输入消息…</string>
+
+    <!-- 海报墙 -->
+    <string name="poster_wall_title">海报墙</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_movies">电影</string>
+    <string name="filter_tv_shows">剧集</string>
+
+    <!-- 节目表 / EPG -->
+    <string name="today">今天</string>
+    <string name="tomorrow">明天</string>
+    <string name="no_programs">暂无节目</string>
+    <string name="record">录制</string>
+
+    <!-- 错误 -->
+    <string name="error_unauthorized">登录已过期，请重新登录</string>
+    <string name="error_server">服务器错误</string>
+    <string name="error_not_found">资源不存在</string>
+
+    <!-- 人物详情 -->
+    <string name="person_biography">人物传记</string>
+    <string name="person_known_for">代表作品</string>
+    <string name="person_filmography">作品年表</string>
+    <string name="person_born">出生</string>
+    <string name="person_died">逝世</string>
+    <string name="person_age_format">(%d 岁)</string>
+    <string name="person_age_years">岁</string>
+    <string name="person_all_types">全部</string>
+    <string name="person_movies">电影</string>
+    <string name="person_tv_shows">剧集</string>
+    <string name="person_in_library">已收藏</string>
+    <string name="person_sort_newest">最新</string>
+    <string name="person_sort_oldest">最早</string>
+    <string name="person_no_matching_works">没有匹配的作品</string>
+    <string name="person_show_more">展开更多</string>
+    <string name="person_show_less">收起</string>
+
+    <!-- 筛选对话框 -->
+    <string name="close">关闭</string>
+    <string name="filter_sort">排序</string>
+    <string name="filter_status">状态</string>
+    <string name="filter_genre">类型</string>
+    <string name="filter_decade">年代</string>
+    <string name="filter_region">地区</string>
+    <string name="filter_resolution">分辨率</string>
+    <string name="filter_audio_language">音频语言</string>
+    <string name="filter_subtitle_language">字幕语言</string>
+    <string name="filter_apply">应用</string>
+    <string name="filter_clear">清除</string>
+
+    <!-- 排序选项 -->
+    <string name="filter_recently_added">最近添加</string>
+    <string name="filter_earliest_added">最早添加</string>
+    <string name="filter_newest_release">最新上映</string>
+    <string name="filter_earliest_release">最早上映</string>
+    <string name="filter_title_az">标题 A-Z</string>
+    <string name="filter_title_za">标题 Z-A</string>
+    <string name="filter_rating_high">评分从高到低</string>
+    <string name="filter_rating_low">评分从低到高</string>
+    <string name="filter_year_newest">年份最新</string>
+    <string name="filter_year_oldest">年份最早</string>
+
+    <!-- 观看状态选项 -->
+    <string name="filter_all_status">全部</string>
+    <string name="filter_unwatched">未观看</string>
+    <string name="filter_in_progress">观看中</string>
+    <string name="filter_watched">已观看</string>
+
+    <!-- 年代选项 -->
+    <string name="filter_all_decades">全部年代</string>
+    <string name="decade_2020s">2020年代</string>
+    <string name="decade_2010s">2010年代</string>
+    <string name="decade_2000s">2000年代</string>
+    <string name="decade_1990s">1990年代</string>
+    <string name="decade_1980s">1980年代</string>
+    <string name="decade_1970s">1970年代</string>
+    <string name="decade_1960s">1960年代</string>
+    <string name="decade_1950s">1950年代</string>
+    <string name="decade_1940s">1940年代</string>
+    <string name="decade_older">更早</string>
+
+    <!-- 分辨率选项 -->
+    <string name="filter_all_resolutions">全部分辨率</string>
+    <string name="resolution_4k">4K</string>
+    <string name="resolution_1080p">1080p</string>
+    <string name="resolution_720p">720p</string>
+    <string name="resolution_480p">480p</string>
+
+    <!-- 地区选项 -->
+    <string name="filter_all_regions">全部地区</string>
+    <string name="region_usa">美国</string>
+    <string name="region_uk">英国</string>
+    <string name="region_china">中国大陆</string>
+    <string name="region_japan">日本</string>
+    <string name="region_south_korea">韩国</string>
+    <string name="region_france">法国</string>
+    <string name="region_germany">德国</string>
+    <string name="region_india">印度</string>
+    <string name="region_canada">加拿大</string>
+    <string name="region_australia">澳大利亚</string>
+    <string name="region_hong_kong">中国香港</string>
+    <string name="region_taiwan">中国台湾</string>
+    <string name="region_thailand">泰国</string>
+    <string name="region_spain">西班牙</string>
+    <string name="region_italy">意大利</string>
+    <string name="region_russia">俄罗斯</string>
+
+    <!-- 语言选项 -->
+    <string name="language_zh">中文</string>
+    <string name="language_en">英语</string>
+    <string name="language_ja">日语</string>
+    <string name="language_ko">韩语</string>
+    <string name="language_fr">法语</string>
+    <string name="language_de">德语</string>
+    <string name="language_es">西班牙语</string>
+    <string name="language_ru">俄语</string>
+
+    <!-- 电影类型 -->
+    <string name="filter_all_genres">全部类型</string>
+    <string name="genre_action">动作</string>
+    <string name="genre_adventure">冒险</string>
+    <string name="genre_animation">动画</string>
+    <string name="genre_comedy">喜剧</string>
+    <string name="genre_crime">犯罪</string>
+    <string name="genre_documentary">纪录片</string>
+    <string name="genre_drama">剧情</string>
+    <string name="genre_family">家庭</string>
+    <string name="genre_fantasy">奇幻</string>
+    <string name="genre_history">历史</string>
+    <string name="genre_horror">恐怖</string>
+    <string name="genre_music">音乐</string>
+    <string name="genre_mystery">悬疑</string>
+    <string name="genre_romance">爱情</string>
+    <string name="genre_sci_fi">科幻</string>
+    <string name="genre_thriller">惊悚</string>
+    <string name="genre_war">战争</string>
+    <string name="genre_western">西部</string>
+
+    <!-- 剧集类型 -->
+    <string name="genre_action_adventure">动作冒险</string>
+    <string name="genre_kids">儿童</string>
+    <string name="genre_news">新闻</string>
+    <string name="genre_reality">真人秀</string>
+    <string name="genre_scifi_fantasy">科幻奇幻</string>
+    <string name="genre_soap">肥皂剧</string>
+    <string name="genre_talk">脱口秀</string>
+    <string name="genre_war_politics">战争与政治</string>
+    <string name="skin_feature_unavailable">皮肤功能页面不可用</string>
+    <string name="skin_feature_player">播放器</string>
+    <string name="skin_feature_query">搜索词</string>
+    <string name="skin_feature_filters">筛选</string>
+    <string name="skin_feature_sort">排序</string>
+    <string name="skin_feature_results">结果</string>
+    <string name="skin_feature_timeline">时间线</string>
+    <string name="skin_feature_tabs">标签</string>
+    <string name="skin_feature_rules">规则</string>
+    <string name="skin_feature_detail">详情</string>
+    <string name="skin_feature_overlay">浮层</string>
+    <string name="skin_feature_controls">控制</string>
+    <string name="offline_files">离线文件</string>
+    <string name="converted_files">转换文件</string>
+    <string name="dvr_files">DVR 文件</string>
+    <string name="no_offline_files">暂无离线文件</string>
+    <string name="create_conversion">转换</string>
+    <string name="convert_range">范围</string>
+    <string name="convert_current_season">当前季（第 %d 季）</string>
+    <string name="convert_full_series">全剧</string>
+    <string name="convert_unwatched_only">仅转换未观看</string>
+    <string name="download_converted_file">下载转换文件</string>
+    <string name="download_complete_message">下载完成：%1$s</string>
+    <string name="download_status_ready">可下载</string>
+    <string name="download_status_processing">处理中</string>
+    <string name="download_status_unavailable">不可用</string>
+    <string name="download_status_queued">等待中</string>
+    <string name="download_status_downloading">下载中</string>
+    <string name="download_status_paused">已暂停</string>
+    <string name="download_status_completed">已下载</string>
+    <string name="download_status_failed">失败</string>
+</resources>

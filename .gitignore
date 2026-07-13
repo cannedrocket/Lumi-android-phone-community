@@ -1,0 +1,25 @@
+# Gradle and Android build output
+.gradle/
+.kotlin/
+build/
+*/build/
+app/.cxx/
+app/src/main/assets/
+
+# Local IDE state
+.idea/
+*.iml
+
+# Android signing and local machine config
+local.properties
+*.jks
+*.keystore
+keystore.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and crash dumps
+*.log
+crash_reports/

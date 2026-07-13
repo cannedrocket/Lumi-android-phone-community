@@ -1,0 +1,32 @@
+{
+  "id": "emptyStateRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "emptyState",
+    "id": "emptyLibrary",
+    "variant": "illustrated",
+    "props": {
+      "icon": "folder"
+    }
+  },
+  "data": {
+    "message": "No items yet",
+    "icon": "folder"
+  },
+  "snapshot": {
+    "type": "emptyState",
+    "variant": "illustrated",
+    "role": "state",
+    "itemCount": 0,
+    "primaryText": "No items yet",
+    "fallbackUsed": false,
+    "supportsFocus": false
+  }
+}

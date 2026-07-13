@@ -1,0 +1,33 @@
+{
+  "id": "errorStateRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "errorState",
+    "id": "libraryError",
+    "variant": "inline",
+    "props": {
+      "showRetry": true
+    }
+  },
+  "data": {
+    "message": "Could not load library",
+    "retryLabel": "Try again",
+    "icon": "error"
+  },
+  "snapshot": {
+    "type": "errorState",
+    "variant": "inline",
+    "role": "state",
+    "itemCount": 0,
+    "primaryText": "Could not load library",
+    "fallbackUsed": false,
+    "supportsFocus": true
+  }
+}

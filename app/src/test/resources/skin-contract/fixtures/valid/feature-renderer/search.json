@@ -1,0 +1,417 @@
+{
+  "id": "searchFeatureShell",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "surface": {
+    "surface": "search",
+    "kind": "feature",
+    "feature": "search",
+    "enabledForClient": true,
+    "layout": {
+      "web": "filterSidebarWithGrid",
+      "macos": "filterSidebarWithGrid",
+      "appleTv": "resultsWithFilterSheet",
+      "androidTv": "resultsWithFilterSheet",
+      "ipad": "filterSidebarWithGrid",
+      "androidTablet": "filterSidebarWithGrid"
+    },
+    "requiredCapabilities": [
+      "feature.search.filterSidebarWithGrid.v1",
+      "feature.search.resultsWithFilterSheet.v1"
+    ],
+    "regions": {
+      "query": {
+        "widget": "SearchInput",
+        "variant": "large",
+        "props": {
+          "debounceMs": 300,
+          "showVoiceButton": true
+        }
+      },
+      "filters": {
+        "widget": "FilterPanel",
+        "variant": "groupedFacets",
+        "groups": [
+          "mediaType",
+          "genre",
+          "year",
+          "rating",
+          "watched",
+          "library"
+        ]
+      },
+      "sort": {
+        "widget": "SortMenu",
+        "variant": "menu",
+        "options": [
+          "relevance",
+          "title",
+          "year",
+          "dateAdded",
+          "rating"
+        ]
+      },
+      "results": {
+        "widget": "SearchResultGrid",
+        "variant": "posterGrid",
+        "pageSize": 40
+      }
+    }
+  },
+  "snapshots": {
+    "web": {
+      "surface": "search",
+      "feature": "search",
+      "layout": "filterSidebarWithGrid",
+      "enabledForClient": true,
+      "controller": "SearchFeatureController",
+      "focusPolicy": "platform",
+      "regionCount": 4,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 4,
+        "virtualized": true,
+        "resultPageSize": 40
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "query",
+          "widget": "SearchInput",
+          "variant": "large",
+          "role": "query",
+          "itemCount": 0,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "filters",
+          "widget": "FilterPanel",
+          "variant": "groupedFacets",
+          "role": "filters",
+          "itemCount": 6,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "sort",
+          "widget": "SortMenu",
+          "variant": "menu",
+          "role": "sort",
+          "itemCount": 5,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "results",
+          "widget": "SearchResultGrid",
+          "variant": "posterGrid",
+          "role": "results",
+          "itemCount": 40,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "macos": {
+      "surface": "search",
+      "feature": "search",
+      "layout": "filterSidebarWithGrid",
+      "enabledForClient": true,
+      "controller": "SearchFeatureController",
+      "focusPolicy": "platform",
+      "regionCount": 4,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 4,
+        "virtualized": true,
+        "resultPageSize": 40
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "query",
+          "widget": "SearchInput",
+          "variant": "large",
+          "role": "query",
+          "itemCount": 0,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "filters",
+          "widget": "FilterPanel",
+          "variant": "groupedFacets",
+          "role": "filters",
+          "itemCount": 6,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "sort",
+          "widget": "SortMenu",
+          "variant": "menu",
+          "role": "sort",
+          "itemCount": 5,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "results",
+          "widget": "SearchResultGrid",
+          "variant": "posterGrid",
+          "role": "results",
+          "itemCount": 40,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "appleTv": {
+      "surface": "search",
+      "feature": "search",
+      "layout": "resultsWithFilterSheet",
+      "enabledForClient": true,
+      "controller": "SearchFeatureController",
+      "focusPolicy": "dpad",
+      "regionCount": 4,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 4,
+        "virtualized": true,
+        "resultPageSize": 40
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "query",
+          "widget": "SearchInput",
+          "variant": "large",
+          "role": "query",
+          "itemCount": 0,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "filters",
+          "widget": "FilterPanel",
+          "variant": "groupedFacets",
+          "role": "filters",
+          "itemCount": 6,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "sort",
+          "widget": "SortMenu",
+          "variant": "menu",
+          "role": "sort",
+          "itemCount": 5,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "results",
+          "widget": "SearchResultGrid",
+          "variant": "posterGrid",
+          "role": "results",
+          "itemCount": 40,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "androidTv": {
+      "surface": "search",
+      "feature": "search",
+      "layout": "resultsWithFilterSheet",
+      "enabledForClient": true,
+      "controller": "SearchFeatureController",
+      "focusPolicy": "dpad",
+      "regionCount": 4,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 4,
+        "virtualized": true,
+        "resultPageSize": 40
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "query",
+          "widget": "SearchInput",
+          "variant": "large",
+          "role": "query",
+          "itemCount": 0,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "filters",
+          "widget": "FilterPanel",
+          "variant": "groupedFacets",
+          "role": "filters",
+          "itemCount": 6,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "sort",
+          "widget": "SortMenu",
+          "variant": "menu",
+          "role": "sort",
+          "itemCount": 5,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "results",
+          "widget": "SearchResultGrid",
+          "variant": "posterGrid",
+          "role": "results",
+          "itemCount": 40,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "ipad": {
+      "surface": "search",
+      "feature": "search",
+      "layout": "filterSidebarWithGrid",
+      "enabledForClient": true,
+      "controller": "SearchFeatureController",
+      "focusPolicy": "touch",
+      "regionCount": 4,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 4,
+        "virtualized": true,
+        "resultPageSize": 40
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "query",
+          "widget": "SearchInput",
+          "variant": "large",
+          "role": "query",
+          "itemCount": 0,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "filters",
+          "widget": "FilterPanel",
+          "variant": "groupedFacets",
+          "role": "filters",
+          "itemCount": 6,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "sort",
+          "widget": "SortMenu",
+          "variant": "menu",
+          "role": "sort",
+          "itemCount": 5,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "results",
+          "widget": "SearchResultGrid",
+          "variant": "posterGrid",
+          "role": "results",
+          "itemCount": 40,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "androidTablet": {
+      "surface": "search",
+      "feature": "search",
+      "layout": "filterSidebarWithGrid",
+      "enabledForClient": true,
+      "controller": "SearchFeatureController",
+      "focusPolicy": "touch",
+      "regionCount": 4,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 4,
+        "virtualized": true,
+        "resultPageSize": 40
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "query",
+          "widget": "SearchInput",
+          "variant": "large",
+          "role": "query",
+          "itemCount": 0,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "filters",
+          "widget": "FilterPanel",
+          "variant": "groupedFacets",
+          "role": "filters",
+          "itemCount": 6,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "sort",
+          "widget": "SortMenu",
+          "variant": "menu",
+          "role": "sort",
+          "itemCount": 5,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "results",
+          "widget": "SearchResultGrid",
+          "variant": "posterGrid",
+          "role": "results",
+          "itemCount": 40,
+          "propCount": 0,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    }
+  }
+}

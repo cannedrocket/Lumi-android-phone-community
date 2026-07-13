@@ -1,0 +1,50 @@
+{
+  "id": "tabsRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "tabs",
+    "id": "detailTabs",
+    "variant": "segmented",
+    "props": {
+      "items": [
+        "overview",
+        "episodes",
+        "similar"
+      ]
+    }
+  },
+  "data": {
+    "activeTab": "overview",
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview"
+      },
+      {
+        "id": "episodes",
+        "label": "Episodes"
+      },
+      {
+        "id": "similar",
+        "label": "Similar"
+      }
+    ]
+  },
+  "snapshot": {
+    "type": "tabs",
+    "variant": "segmented",
+    "role": "tabs",
+    "itemCount": 3,
+    "primaryText": "Overview",
+    "tabCount": 3,
+    "fallbackUsed": false,
+    "supportsFocus": true
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "railRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "rail",
+    "id": "continueWatching",
+    "variant": "continueWatching",
+    "props": {
+      "cardComponent": "posterCard",
+      "showHeader": true,
+      "snapToItems": true
+    }
+  },
+  "data": {
+    "title": "Continue Watching",
+    "items": [
+      {
+        "id": "m1",
+        "title": "Arrival",
+        "subtitle": "42% watched"
+      },
+      {
+        "id": "m2",
+        "title": "Severance",
+        "subtitle": "Episode 4"
+      },
+      {
+        "id": "m3",
+        "title": "Foundation",
+        "subtitle": "Episode 2"
+      }
+    ]
+  },
+  "snapshot": {
+    "type": "rail",
+    "variant": "continueWatching",
+    "role": "rail",
+    "itemCount": 3,
+    "primaryText": "Continue Watching",
+    "fallbackUsed": false,
+    "supportsFocus": false
+  }
+}

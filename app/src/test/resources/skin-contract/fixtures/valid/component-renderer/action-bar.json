@@ -1,0 +1,55 @@
+{
+  "id": "actionBarRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "actionBar",
+    "id": "detailActions",
+    "variant": "primaryPlay",
+    "props": {
+      "actions": [
+        "play",
+        "favorite",
+        "more"
+      ]
+    }
+  },
+  "data": {
+    "actions": [
+      {
+        "id": "play",
+        "label": "Play",
+        "style": "primary",
+        "enabled": true
+      },
+      {
+        "id": "favorite",
+        "label": "Favorite",
+        "style": "secondary",
+        "enabled": true
+      },
+      {
+        "id": "more",
+        "label": "More",
+        "style": "icon",
+        "enabled": true
+      }
+    ]
+  },
+  "snapshot": {
+    "type": "actionBar",
+    "variant": "primaryPlay",
+    "role": "actions",
+    "itemCount": 3,
+    "primaryText": "Play",
+    "actionCount": 3,
+    "fallbackUsed": false,
+    "supportsFocus": true
+  }
+}

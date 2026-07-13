@@ -1,0 +1,276 @@
+{
+  "id": "playerFeatureShell",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "surface": {
+    "surface": "player",
+    "kind": "feature",
+    "feature": "player",
+    "enabledForClient": true,
+    "layout": {
+      "web": "overlayControls",
+      "macos": "overlayControls",
+      "appleTv": "fullScreenOverlay",
+      "androidTv": "fullScreenOverlay",
+      "ipad": "overlayControls",
+      "androidTablet": "overlayControls"
+    },
+    "requiredCapabilities": [
+      "feature.player.fullScreenOverlay.v1",
+      "feature.player.overlayControls.v1"
+    ],
+    "regions": {
+      "overlay": {
+        "widget": "PlayerOverlay",
+        "variant": "fullScreenOverlay",
+        "props": {
+          "autoHideMs": 4000
+        }
+      },
+      "controls": {
+        "widget": "PlayerControls",
+        "variant": "tvFocused",
+        "props": {
+          "showTimeline": true,
+          "showSecondaryActions": true
+        }
+      }
+    }
+  },
+  "snapshots": {
+    "web": {
+      "surface": "player",
+      "feature": "player",
+      "layout": "overlayControls",
+      "enabledForClient": true,
+      "controller": "PlayerFeatureController",
+      "focusPolicy": "platform",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": false,
+        "autoHideMs": 4000
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "overlay",
+          "widget": "PlayerOverlay",
+          "variant": "fullScreenOverlay",
+          "role": "overlay",
+          "itemCount": 0,
+          "propCount": 1,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "controls",
+          "widget": "PlayerControls",
+          "variant": "tvFocused",
+          "role": "controls",
+          "itemCount": 2,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "macos": {
+      "surface": "player",
+      "feature": "player",
+      "layout": "overlayControls",
+      "enabledForClient": true,
+      "controller": "PlayerFeatureController",
+      "focusPolicy": "platform",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": false,
+        "autoHideMs": 4000
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "overlay",
+          "widget": "PlayerOverlay",
+          "variant": "fullScreenOverlay",
+          "role": "overlay",
+          "itemCount": 0,
+          "propCount": 1,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "controls",
+          "widget": "PlayerControls",
+          "variant": "tvFocused",
+          "role": "controls",
+          "itemCount": 2,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "appleTv": {
+      "surface": "player",
+      "feature": "player",
+      "layout": "fullScreenOverlay",
+      "enabledForClient": true,
+      "controller": "PlayerFeatureController",
+      "focusPolicy": "dpad",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": false,
+        "autoHideMs": 4000
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "overlay",
+          "widget": "PlayerOverlay",
+          "variant": "fullScreenOverlay",
+          "role": "overlay",
+          "itemCount": 0,
+          "propCount": 1,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "controls",
+          "widget": "PlayerControls",
+          "variant": "tvFocused",
+          "role": "controls",
+          "itemCount": 2,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "androidTv": {
+      "surface": "player",
+      "feature": "player",
+      "layout": "fullScreenOverlay",
+      "enabledForClient": true,
+      "controller": "PlayerFeatureController",
+      "focusPolicy": "dpad",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": false,
+        "autoHideMs": 4000
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "overlay",
+          "widget": "PlayerOverlay",
+          "variant": "fullScreenOverlay",
+          "role": "overlay",
+          "itemCount": 0,
+          "propCount": 1,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "controls",
+          "widget": "PlayerControls",
+          "variant": "tvFocused",
+          "role": "controls",
+          "itemCount": 2,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "ipad": {
+      "surface": "player",
+      "feature": "player",
+      "layout": "overlayControls",
+      "enabledForClient": true,
+      "controller": "PlayerFeatureController",
+      "focusPolicy": "touch",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": false,
+        "autoHideMs": 4000
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "overlay",
+          "widget": "PlayerOverlay",
+          "variant": "fullScreenOverlay",
+          "role": "overlay",
+          "itemCount": 0,
+          "propCount": 1,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "controls",
+          "widget": "PlayerControls",
+          "variant": "tvFocused",
+          "role": "controls",
+          "itemCount": 2,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    },
+    "androidTablet": {
+      "surface": "player",
+      "feature": "player",
+      "layout": "overlayControls",
+      "enabledForClient": true,
+      "controller": "PlayerFeatureController",
+      "focusPolicy": "touch",
+      "regionCount": 2,
+      "businessRulesLocked": true,
+      "performanceBudget": {
+        "maxRegions": 2,
+        "virtualized": false,
+        "autoHideMs": 4000
+      },
+      "fallbackUsed": false,
+      "renderedRegions": [
+        {
+          "id": "overlay",
+          "widget": "PlayerOverlay",
+          "variant": "fullScreenOverlay",
+          "role": "overlay",
+          "itemCount": 0,
+          "propCount": 1,
+          "fallbackUsed": false,
+          "businessOwned": true
+        },
+        {
+          "id": "controls",
+          "widget": "PlayerControls",
+          "variant": "tvFocused",
+          "role": "controls",
+          "itemCount": 2,
+          "propCount": 2,
+          "fallbackUsed": false,
+          "businessOwned": true
+        }
+      ]
+    }
+  }
+}

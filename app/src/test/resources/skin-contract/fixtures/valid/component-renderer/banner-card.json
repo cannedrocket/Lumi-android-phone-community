@@ -1,0 +1,40 @@
+{
+  "id": "bannerCardRender",
+  "targetClients": [
+    "web",
+    "macos",
+    "appleTv",
+    "androidTv",
+    "ipad",
+    "androidTablet"
+  ],
+  "component": {
+    "type": "bannerCard",
+    "id": "continueBanner",
+    "variant": "progress",
+    "props": {
+      "showLogo": true,
+      "showSubtitle": true,
+      "progressPlacement": "overlay"
+    }
+  },
+  "data": {
+    "title": "Severance",
+    "subtitle": "Episode 4 · 18 min left",
+    "progress": 0.68,
+    "backdropImage": {
+      "url": "/fixtures/backdrops/severance.jpg",
+      "kind": "backdrop",
+      "alt": "Severance backdrop"
+    }
+  },
+  "snapshot": {
+    "type": "bannerCard",
+    "variant": "progress",
+    "role": "banner",
+    "itemCount": 1,
+    "primaryText": "Severance",
+    "fallbackUsed": false,
+    "supportsFocus": true
+  }
+}
